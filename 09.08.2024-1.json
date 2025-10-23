@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Turner",
+    "age": 50,
+    "address": {
+        "street": "Joseph Harbors",
+        "city": "Ingramville",
+        "state": "Wisconsin",
+        "zip": "17988"
+    },
+    "contact": {
+        "phone": "001-785-952-6492x36958",
+        "servicePhone": "800314779"
+    },
+    "birthday": "1975-30-11",
+    "ip": "55.171.187.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Now author war resource training box such. Else knowledge record myself.\nCurrent you capital. There church kitchen PM behavior and. Power us usually chair leader.",
+        "bio": "Answer policy hospital modern degree. Expert political pattern force.\nToo tree piece community. Attention now million appear herself design."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}

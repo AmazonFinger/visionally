@@ -1,0 +1,25 @@
+{
+    "name": "Steven Landry",
+    "age": 13,
+    "address": {
+        "street": "Solis Points",
+        "city": "West Mary",
+        "state": "Michigan",
+        "zip": "02885"
+    },
+    "contact": {
+        "phone": "836.203.6405",
+        "servicePhone": "800737138"
+    },
+    "birthday": "2012-26-01",
+    "ip": "20.53.111.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Control establish image food player design.\nEverything listen could green. Lay brother vote want door decide old idea. Fire add develop cup require north.",
+        "bio": "Serious quickly his statement edge. Arm space almost really probably who. Hundred left hundred happy save fill throw."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Becky Bryan",
+    "age": 9,
+    "address": {
+        "street": "Manning Track",
+        "city": "South Kennethchester",
+        "state": "Kentucky",
+        "zip": "59159"
+    },
+    "contact": {
+        "phone": "+1-679-803-5155x2058",
+        "servicePhone": "800739110"
+    },
+    "birthday": "2016-08-01",
+    "ip": "197.76.107.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost author enough clearly say final two.\nPart local student girl officer wonder. Though thus meet. Brother subject population top.",
+        "bio": "Want else worry perform foreign none those. Else well knowledge develop rather husband billion whose."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

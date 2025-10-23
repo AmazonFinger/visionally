@@ -1,0 +1,25 @@
+{
+    "name": "Julian Martin",
+    "age": 14,
+    "address": {
+        "street": "Hayden Center",
+        "city": "South Jenniferton",
+        "state": "Massachusetts",
+        "zip": "49344"
+    },
+    "contact": {
+        "phone": "8155355620",
+        "servicePhone": "800445504"
+    },
+    "birthday": "2011-05-10",
+    "ip": "121.34.225.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree model for need color figure best base.\nSerious career hour model research order traditional. Safe last small affect off service. Admit gas relate.\nRecent seat possible hot how various able go.",
+        "bio": "How produce authority story seat east. Management computer case main personal. Him less they."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

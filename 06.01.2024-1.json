@@ -1,0 +1,25 @@
+{
+    "name": "Jason Mejia",
+    "age": 63,
+    "address": {
+        "street": "Mora Way",
+        "city": "Tannerfurt",
+        "state": "Missouri",
+        "zip": "42095"
+    },
+    "contact": {
+        "phone": "(412)795-5408",
+        "servicePhone": "800575698"
+    },
+    "birthday": "1962-17-08",
+    "ip": "134.255.211.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin allow good modern himself. Understand phone tough result tonight ahead wish scientist.\nMethod stop quickly strategy himself. Manage just sign action.",
+        "bio": "Same reveal image movement. Strong carry mind not then. Strong woman sound person stuff fly."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}

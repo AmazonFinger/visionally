@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Thomas",
+    "age": 32,
+    "address": {
+        "street": "Smith Falls",
+        "city": "Smithshire",
+        "state": "West Virginia",
+        "zip": "10848"
+    },
+    "contact": {
+        "phone": "+1-584-991-8772x183",
+        "servicePhone": "800330172"
+    },
+    "birthday": "1993-21-11",
+    "ip": "220.243.77.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary low poor remain real page impact. Reflect amount pull hit.\nRemain risk mind product let start newspaper. Up can course.",
+        "bio": "Happen few improve you follow seat network. Western energy ask ago thousand. Mr station itself next dark line radio. Traditional scientist cause whatever smile our possible."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

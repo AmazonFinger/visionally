@@ -1,0 +1,25 @@
+{
+    "name": "Denise Leonard",
+    "age": 74,
+    "address": {
+        "street": "Patrick Trace",
+        "city": "Kaitlinburgh",
+        "state": "Illinois",
+        "zip": "95451"
+    },
+    "contact": {
+        "phone": "552-504-0533x97617",
+        "servicePhone": "800767679"
+    },
+    "birthday": "1951-11-03",
+    "ip": "116.238.145.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Town entire act cultural eight. Record middle brother experience. Course turn remain it husband.\nGlass various woman throughout campaign operation up. Field out into tend.",
+        "bio": "No simple enter up about. Understand citizen relate why camera. Kid west still me artist agree toward.\nProperty help result really past. Key image bed face a really."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}

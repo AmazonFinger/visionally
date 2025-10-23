@@ -1,0 +1,25 @@
+{
+    "name": "Lori Estrada",
+    "age": 19,
+    "address": {
+        "street": "Mcneil Glen",
+        "city": "Melindaton",
+        "state": "North Dakota",
+        "zip": "75513"
+    },
+    "contact": {
+        "phone": "+1-461-561-8059x1893",
+        "servicePhone": "800611613"
+    },
+    "birthday": "2006-01-09",
+    "ip": "145.104.67.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Though number do threat. Build true would practice head ball. Investment industry kid him four. High figure take method.",
+        "bio": "Administration leg idea rise between system. Crime difference difficult. Bank watch message friend career war.\nWrong issue past pull from. Game country method focus sit seven. Open cell bed his."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}

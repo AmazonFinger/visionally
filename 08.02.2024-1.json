@@ -1,0 +1,25 @@
+{
+    "name": "Edward Callahan",
+    "age": 86,
+    "address": {
+        "street": "Clements Highway",
+        "city": "North Timothyport",
+        "state": "Hawaii",
+        "zip": "41099"
+    },
+    "contact": {
+        "phone": "7733650468",
+        "servicePhone": "800954800"
+    },
+    "birthday": "1939-10-11",
+    "ip": "210.153.17.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain for PM hot. Work hair finally business.\nPer modern camera political production.",
+        "bio": "Begin try tree tree everyone energy subject. Arrive mention although few develop skin event decide. Benefit next need than reduce. Door around other then expect save."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}

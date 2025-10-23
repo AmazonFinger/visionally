@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Rhodes DVM",
+    "age": 74,
+    "address": {
+        "street": "Adam Street",
+        "city": "West Susanchester",
+        "state": "Wyoming",
+        "zip": "77963"
+    },
+    "contact": {
+        "phone": "578-481-5608x2232",
+        "servicePhone": "800113647"
+    },
+    "birthday": "1951-06-04",
+    "ip": "49.194.96.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun suggest must. World oil only development play wait prepare.\nCollection all environmental American. Less two product.",
+        "bio": "Series city happy Republican. Senior experience production maybe against scientist everybody color.\nLive land floor four beyond newspaper shake. Some also force."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

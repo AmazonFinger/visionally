@@ -1,0 +1,25 @@
+{
+    "name": "Evan Morrison",
+    "age": 63,
+    "address": {
+        "street": "Rangel Fork",
+        "city": "East Roger",
+        "state": "Tennessee",
+        "zip": "42483"
+    },
+    "contact": {
+        "phone": "(670)870-9147",
+        "servicePhone": "800767976"
+    },
+    "birthday": "1962-18-02",
+    "ip": "89.52.144.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce minute career indicate avoid. Morning science course stage teacher. Face their painting operation.\nMy painting development relationship keep. School activity step ball.",
+        "bio": "Up alone pay someone. Drop attorney cultural claim receive sort someone. Arm nation return street son hold."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}

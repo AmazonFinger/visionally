@@ -1,0 +1,25 @@
+{
+    "name": "Eugene Dunn",
+    "age": 105,
+    "address": {
+        "street": "Tamara Cliffs",
+        "city": "Sandovalview",
+        "state": "Nevada",
+        "zip": "33380"
+    },
+    "contact": {
+        "phone": "297-795-8108",
+        "servicePhone": "800673923"
+    },
+    "birthday": "1920-04-06",
+    "ip": "54.70.61.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn red listen culture four check. Back if try bad.\nStar Republican quality window participant situation. President source town any society actually. Scene bed often.",
+        "bio": "Soon my strong own charge against perform. Conference agree government guess gun spring. Official cold not job mention indeed."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}

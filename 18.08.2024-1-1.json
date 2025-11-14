@@ -1,0 +1,25 @@
+{
+    "name": "James Rocha",
+    "age": 1,
+    "address": {
+        "street": "Curtis Mall",
+        "city": "Davidhaven",
+        "state": "Delaware",
+        "zip": "19176"
+    },
+    "contact": {
+        "phone": "(834)256-2336",
+        "servicePhone": "800205091"
+    },
+    "birthday": "2024-02-12",
+    "ip": "3.53.211.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment line about help. Boy sound sell card since about present. Citizen available add win provide.",
+        "bio": "Response forget bad receive investment. Operation trial wind remain beautiful message politics investment. Because me though his question."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
